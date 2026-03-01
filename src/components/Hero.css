@@ -22,12 +22,9 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: radial-gradient(
-    ellipse at 50% 30%,
-    rgba(240, 192, 64, 0.08) 0%,
-    rgba(240, 192, 64, 0.03) 30%,
-    transparent 60%
-  );
+  background:
+    radial-gradient(ellipse at 20% 50%, rgba(124, 58, 237, 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
 }
 
 .floating-particles {
@@ -43,7 +40,7 @@
   position: absolute;
   width: 4px;
   height: 4px;
-  background: var(--color-accent);
+  background: rgba(167, 139, 250, 0.8);
   border-radius: 50%;
   opacity: 0;
   animation: float 12s infinite ease-in-out;
@@ -56,14 +53,14 @@
     transform: translateY(0) translateX(0);
   }
   10% {
-    opacity: 0.3;
+    opacity: 0.4;
   }
   50% {
-    opacity: 0.6;
+    opacity: 0.8;
     transform: translateY(-100px) translateX(50px);
   }
   90% {
-    opacity: 0.3;
+    opacity: 0.4;
   }
 }
 
@@ -77,7 +74,7 @@
 .hero-greeting {
   font-size: 1.125rem;
   font-weight: 500;
-  color: var(--color-accent);
+  color: #a78bfa;
   margin-bottom: 1rem;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -87,7 +84,7 @@
   font-size: clamp(3rem, 8vw, 5rem);
   font-weight: 700;
   margin-bottom: 1.5rem;
-  background: linear-gradient(135deg, var(--color-text-primary), var(--color-accent));
+  background: linear-gradient(135deg, #ffffff 0%, #a78bfa 50%, #60a5fa 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -138,27 +135,29 @@
 }
 
 .btn-primary {
-  background: var(--color-accent);
-  color: var(--color-bg-primary);
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-secondary));
+  color: #ffffff;
+  border-color: transparent;
   box-shadow: var(--shadow-accent);
 }
 
 .btn-primary:hover {
-  background: var(--color-accent-hover);
   transform: translateY(-2px);
-  box-shadow: 0 8px 32px rgba(240, 192, 64, 0.25);
+  box-shadow: 0 8px 32px rgba(124, 58, 237, 0.4), var(--shadow-glow);
+  filter: brightness(1.1);
 }
 
 .btn-secondary {
   background: transparent;
   color: var(--color-text-primary);
-  border-color: var(--color-border-hover);
+  border-color: rgba(124, 58, 237, 0.4);
 }
 
 .btn-secondary:hover {
-  background: var(--color-bg-elevated);
+  background: rgba(124, 58, 237, 0.1);
   border-color: var(--color-accent);
   transform: translateY(-2px);
+  box-shadow: 0 0 16px rgba(124, 58, 237, 0.2);
 }
 
 .hero-social {
@@ -175,7 +174,7 @@
   align-items: center;
   justify-content: center;
   border-radius: 50%;
-  background: var(--color-bg-elevated);
+  background: rgba(255, 255, 255, 0.05);
   color: var(--color-text-secondary);
   font-size: 1.25rem;
   transition: all var(--transition-base);
@@ -183,10 +182,10 @@
 }
 
 .social-link:hover {
-  background: var(--color-accent);
-  color: var(--color-bg-primary);
+  background: rgba(124, 58, 237, 0.2);
+  color: #a78bfa;
   transform: translateY(-4px);
-  box-shadow: var(--shadow-accent);
+  box-shadow: 0 0 16px rgba(124, 58, 237, 0.4);
   border-color: var(--color-accent);
 }
 
@@ -203,6 +202,7 @@
   background: linear-gradient(
     to bottom,
     var(--color-accent),
+    var(--color-accent-secondary),
     transparent
   );
   border-radius: 2px;

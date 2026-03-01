@@ -1,5 +1,5 @@
 .contact {
-  background: var(--color-bg-primary);
+  background: transparent;
   position: relative;
   overflow: hidden;
 }
@@ -12,7 +12,7 @@
   height: 100%;
   background: radial-gradient(
     ellipse at 80% 50%,
-    rgba(240, 192, 64, 0.06) 0%,
+    rgba(124, 58, 237, 0.06) 0%,
     transparent 50%
   );
   z-index: 0;
@@ -41,10 +41,12 @@
 
 /* Form Styles */
 .contact-form-wrapper {
-  background: var(--color-bg-elevated);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
   padding: 2.5rem;
   border-radius: var(--radius-lg);
-  border: 1px solid var(--color-border);
+  border: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .contact-form {
@@ -71,17 +73,23 @@
   font-size: 1rem;
   font-family: var(--font-body);
   color: var(--color-text-primary);
-  background: var(--color-bg-primary);
-  border: 1px solid var(--color-border);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
   border-radius: var(--radius-md);
   transition: all var(--transition-base);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+  color: var(--color-text-tertiary);
 }
 
 .form-group input:focus,
 .form-group textarea:focus {
   outline: none;
   border-color: var(--color-accent);
-  box-shadow: 0 0 0 3px var(--color-accent-dim);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.15);
+  background: rgba(124, 58, 237, 0.05);
 }
 
 .form-group textarea {
@@ -92,6 +100,24 @@
 .btn-submit {
   margin-top: 0.5rem;
   width: 100%;
+  background: linear-gradient(135deg, var(--color-accent), var(--color-accent-secondary));
+  color: #ffffff;
+  border: none;
+  box-shadow: var(--shadow-accent);
+  padding: 1rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-base);
+  font-family: var(--font-body);
+  letter-spacing: 0.02em;
+}
+
+.btn-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px rgba(124, 58, 237, 0.4), var(--shadow-glow);
+  filter: brightness(1.1);
 }
 
 /* Contact Info Styles */
@@ -112,17 +138,19 @@
   align-items: center;
   gap: 1.5rem;
   padding: 1.5rem;
-  background: var(--color-bg-elevated);
-  border: 1px solid var(--color-border);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: var(--radius-lg);
   transition: all var(--transition-base);
   cursor: pointer;
 }
 
 .contact-info-item:hover {
-  border-color: var(--color-accent);
-  background: var(--color-bg-tertiary);
-  box-shadow: var(--shadow-md);
+  border-color: rgba(124, 58, 237, 0.4);
+  background: rgba(124, 58, 237, 0.05);
+  box-shadow: 0 8px 32px rgba(124, 58, 237, 0.15);
 }
 
 .contact-icon {
@@ -133,15 +161,17 @@
   align-items: center;
   justify-content: center;
   font-size: 1.5rem;
-  color: var(--color-accent);
-  background: var(--color-accent-dim);
+  color: #a78bfa;
+  background: rgba(124, 58, 237, 0.15);
   border-radius: 50%;
   transition: all var(--transition-base);
+  border: 1px solid rgba(124, 58, 237, 0.3);
 }
 
 .contact-info-item:hover .contact-icon {
   transform: scale(1.1);
-  box-shadow: var(--shadow-accent);
+  box-shadow: 0 0 16px rgba(124, 58, 237, 0.4);
+  background: rgba(124, 58, 237, 0.25);
 }
 
 .contact-details {

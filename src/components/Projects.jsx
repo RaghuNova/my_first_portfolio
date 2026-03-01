@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { useInView } from 'framer-motion';
 import { useRef } from 'react';
-import { FaExternalLinkAlt, FaGithub } from 'react-icons/fa';
+import { FaGithub } from 'react-icons/fa';
 import './Projects.css';
 
 const Projects = () => {
@@ -10,40 +10,28 @@ const Projects = () => {
 
   const projects = [
     {
-      title: 'TaskFlow',
+      title: 'AI Detective Game',
       description:
-        'A comprehensive task management application featuring user authentication, drag-and-drop functionality, and real-time updates. Built with MERN stack to streamline project workflows and boost team productivity.',
-      tags: ['React', 'Node.js', 'Express', 'MongoDB', 'Socket.io'],
-      demoLink: '#',
-      codeLink: '#',
+        'An interactive AI-powered detective game where players solve mysteries using AI-generated clues and logic. Built with modern web technologies and AI APIs.',
+      tags: ['React', 'Node.js', 'AI APIs', 'JavaScript'],
+      codeLink: 'https://github.com/RaghuNova',
       gradient: 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)',
     },
     {
-      title: 'DevConnect',
+      title: 'Cucumber Disease Detector',
       description:
-        'A social platform designed specifically for developers to showcase their work, share code snippets, and connect with peers. Features include customizable profiles, real-time messaging, and collaborative coding spaces.',
-      tags: ['React', 'Node.js', 'MongoDB', 'JWT', 'REST API'],
-      demoLink: '#',
-      codeLink: '#',
+        'A deep learning project that detects cucumber leaf diseases using CNN models. The model was trained on agricultural datasets and deployed with a web interface.',
+      tags: ['Python', 'TensorFlow', 'CNN', 'Flask'],
+      codeLink: 'https://github.com/RaghuNova',
+      gradient: 'linear-gradient(135deg, #11998e 0%, #38ef7d 100%)',
+    },
+    {
+      title: 'Blog Website',
+      description:
+        'A fullstack blog website where users can read and publish articles. Includes authentication and database integration.',
+      tags: ['React', 'Node.js', 'MongoDB', 'JWT'],
+      codeLink: 'https://github.com/RaghuNova',
       gradient: 'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)',
-    },
-    {
-      title: 'WeatherLens',
-      description:
-        'An intuitive weather dashboard that provides location-based forecasts with interactive charts and visualizations. Integrates multiple weather APIs to deliver accurate, real-time meteorological data.',
-      tags: ['React', 'Chart.js', 'Weather API', 'Geolocation'],
-      demoLink: '#',
-      codeLink: '#',
-      gradient: 'linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)',
-    },
-    {
-      title: 'CodeVault',
-      description:
-        'A powerful code snippet manager with syntax highlighting, tagging system, and search capabilities. Organize and retrieve your code snippets efficiently with markdown support and multiple language syntax.',
-      tags: ['React', 'Node.js', 'Express', 'PostgreSQL', 'Prism.js'],
-      demoLink: '#',
-      codeLink: '#',
-      gradient: 'linear-gradient(135deg, #fa709a 0%, #fee140 100%)',
     },
   ];
 
@@ -112,24 +100,13 @@ const Projects = () => {
 
                   <div className="project-links">
                     <a
-                      href={project.demoLink}
-                      className="project-link"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      aria-label="View project demo"
-                    >
-                      <FaExternalLinkAlt />
-                      <span>View Project</span>
-                    </a>
-                    <a
                       href={project.codeLink}
-                      className="project-link"
+                      className="project-link project-link-github"
                       target="_blank"
                       rel="noopener noreferrer"
-                      aria-label="View source code"
                     >
                       <FaGithub />
-                      <span>Source Code</span>
+                      <span>View on GitHub</span>
                     </a>
                   </div>
                 </div>

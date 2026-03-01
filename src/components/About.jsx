@@ -10,7 +10,7 @@ const About = () => {
   const stats = [
     { value: '2+', label: 'Years Coding' },
     { value: '10+', label: 'Projects Built' },
-    { value: '5+', label: 'Technologies' },
+    { value: '2025', label: 'Freelancing Since' },
   ];
 
   const containerVariants = {

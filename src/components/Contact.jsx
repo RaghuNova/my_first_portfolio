@@ -33,20 +33,20 @@ const Contact = () => {
     {
       icon: <FaEnvelope />,
       label: 'Email',
-      value: 'raghavendra.n@example.com',
-      link: 'mailto:raghavendra.n@example.com',
+      value: 'raghavendra082005@gmail.com',
+      link: 'mailto:raghavendra082005@gmail.com',
     },
     {
       icon: <FaPhone />,
       label: 'Phone',
-      value: '+91 98765 43210',
-      link: 'tel:+919876543210',
+      value: '+91 90000 00000',
+      link: 'tel:+919000000000',
     },
     {
       icon: <FaGithub />,
       label: 'GitHub',
-      value: 'raghavendra-n',
-      link: 'https://github.com/raghavendra-n',
+      value: 'RaghuNova',
+      link: 'https://github.com/RaghuNova',
     },
     {
       icon: <FaLinkedin />,

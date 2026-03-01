@@ -1,5 +1,5 @@
 .skills {
-  background: var(--color-bg-secondary);
+  background: transparent;
   position: relative;
 }
 
@@ -9,7 +9,9 @@
 }
 
 .skill-category {
-  background: var(--color-bg-elevated);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   padding: var(--spacing-md);
   border-radius: var(--radius-lg);
   border: 1px solid var(--color-border);
@@ -17,13 +19,16 @@
 }
 
 .skill-category:hover {
-  border-color: var(--color-border-hover);
+  border-color: rgba(124, 58, 237, 0.3);
 }
 
 .category-title {
   font-size: 1.5rem;
   font-weight: 600;
-  color: var(--color-text-primary);
+  background: linear-gradient(135deg, #a78bfa, #60a5fa);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
   margin-bottom: 1.5rem;
   padding-bottom: 1rem;
   border-bottom: 1px solid var(--color-border);
@@ -36,10 +41,12 @@
 }
 
 .skill-card {
-  background: var(--color-bg-primary);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
   padding: 2rem 1.5rem;
   border-radius: var(--radius-md);
-  border: 1px solid var(--color-border);
+  border: 1px solid rgba(255, 255, 255, 0.08);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -63,8 +70,9 @@
 
 .skill-card:hover {
   border-color: var(--skill-color, var(--color-accent));
-  background: var(--color-bg-secondary);
-  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+  background: rgba(255, 255, 255, 0.06);
+  box-shadow: 0 8px 32px rgba(124, 58, 237, 0.2);
+  transform: translateY(-4px);
 }
 
 .skill-card:hover::before {

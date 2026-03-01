@@ -30,7 +30,7 @@ const Experience = () => {
       title: 'Freelance Web Developer',
       organization: 'Self-Employed',
       location: 'Remote',
-      period: '2023 - Present',
+      period: '2025 - Present',
       description:
         'Building custom web solutions for small businesses and startups. Specialized in creating responsive, performant websites and web applications using modern technologies.',
       highlights: [

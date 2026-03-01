@@ -1,0 +1,165 @@
+.star-background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background: var(--color-bg-primary);
+}
+
+/* ── Nebula gradient blobs ── */
+.nebula {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(80px);
+  pointer-events: none;
+}
+
+.nebula-1 {
+  width: 600px;
+  height: 600px;
+  top: -10%;
+  left: -5%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(124, 58, 237, 0.18) 0%,
+    rgba(59, 130, 246, 0.08) 50%,
+    transparent 70%
+  );
+  animation: nebulaDrift 20s ease-in-out infinite alternate;
+}
+
+.nebula-2 {
+  width: 700px;
+  height: 700px;
+  bottom: -15%;
+  right: -10%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(59, 130, 246, 0.15) 0%,
+    rgba(124, 58, 237, 0.06) 50%,
+    transparent 70%
+  );
+  animation: nebulaDrift 25s ease-in-out infinite alternate-reverse;
+}
+
+.nebula-3 {
+  width: 400px;
+  height: 400px;
+  top: 40%;
+  left: 55%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(167, 139, 250, 0.1) 0%,
+    transparent 60%
+  );
+  animation: nebulaDrift 18s ease-in-out infinite alternate;
+  animation-delay: -8s;
+}
+
+.nebula-4 {
+  width: 350px;
+  height: 350px;
+  top: 15%;
+  right: 20%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(96, 165, 250, 0.08) 0%,
+    transparent 60%
+  );
+  animation: nebulaDrift 22s ease-in-out infinite alternate-reverse;
+  animation-delay: -4s;
+}
+
+@keyframes nebulaDrift {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  100% {
+    transform: translate(30px, 20px) scale(1.08);
+  }
+}
+
+/* ── Individual stars ── */
+.star {
+  position: absolute;
+  border-radius: 50%;
+  background: #ffffff;
+  animation: twinkle var(--star-duration, 4s) ease-in-out infinite;
+}
+
+/* Slight blue tint for some stars via nth-child */
+.star:nth-child(3n) {
+  background: #c4b5fd;
+}
+.star:nth-child(5n) {
+  background: #93c5fd;
+}
+.star:nth-child(7n) {
+  background: #e0e7ff;
+}
+
+@keyframes twinkle {
+  0%, 100% {
+    opacity: var(--star-base-opacity, 0.5);
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.05;
+    transform: scale(0.6);
+  }
+}
+
+/* ── Shooting stars (bottom → top) ── */
+.shooting-star {
+  position: absolute;
+  bottom: -200px;
+  width: 2px;
+  height: 160px;
+  background: linear-gradient(
+    to top,
+    transparent 0%,
+    rgba(167, 139, 250, 0.8) 40%,
+    rgba(255, 255, 255, 1) 80%,
+    transparent 100%
+  );
+  border-radius: 100px;
+  opacity: 0;
+  animation: shootingStar var(--shoot-duration, 2s) ease-in infinite;
+}
+
+@keyframes shootingStar {
+  0% {
+    opacity: 0;
+    transform: translateY(0);
+  }
+  10% {
+    opacity: 1;
+  }
+  80% {
+    opacity: 0.6;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-120vh);
+  }
+}
+
+@media (max-width: 768px) {
+  .nebula-1,
+  .nebula-2 {
+    width: 350px;
+    height: 350px;
+  }
+  .nebula-3,
+  .nebula-4 {
+    width: 250px;
+    height: 250px;
+  }
+  .shooting-star {
+    display: none;
+  }
+}

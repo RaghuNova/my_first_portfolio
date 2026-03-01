@@ -22,7 +22,7 @@ const Footer = () => {
 
           <div className="footer-social">
             <a
-              href="https://github.com/raghavendra-n"
+              href="https://github.com/RaghuNova"
               target="_blank"
               rel="noopener noreferrer"
               className="footer-social-link"
@@ -40,7 +40,7 @@ const Footer = () => {
               <FaLinkedin />
             </a>
             <a
-              href="mailto:raghavendra.n@example.com"
+              href="mailto:raghavendra082005@gmail.com"
               className="footer-social-link"
               aria-label="Email"
             >

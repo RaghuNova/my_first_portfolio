@@ -109,7 +109,7 @@ const Hero = () => {
 
         <motion.div className="hero-social" variants={itemVariants}>
           <a
-            href="https://github.com/raghavendra-n"
+            href="https://github.com/RaghuNova"
             target="_blank"
             rel="noopener noreferrer"
             className="social-link"
@@ -127,7 +127,7 @@ const Hero = () => {
             <FaLinkedin />
           </a>
           <a
-            href="mailto:raghavendra.n@example.com"
+            href="mailto:raghavendra082005@gmail.com"
             className="social-link"
             aria-label="Email"
           >
